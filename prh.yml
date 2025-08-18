@@ -1,0 +1,268 @@
+version: 1
+
+rules:
+  # 技術用語の統一
+  - expected: インターフェース
+    patterns:
+      - インターフェイス
+      - インタフェース
+      - インタフェイス
+
+  - expected: エンジニア
+    patterns:
+      - エンジニヤ
+
+  - expected: サーバー
+    patterns:
+      - サーバ
+
+  - expected: ユーザー
+    patterns:
+      - ユーザ
+
+  - expected: コンピューター
+    patterns:
+      - コンピュータ
+
+  - expected: プロバイダー
+    patterns:
+      - プロバイダ
+
+  - expected: セキュリティー
+    patterns:
+      - セキュリティ
+
+  - expected: プライバシー
+    patterns:
+      - プライバシ
+
+  - expected: ディレクトリー
+    patterns:
+      - ディレクトリ
+
+  - expected: カテゴリー
+    patterns:
+      - カテゴリ
+
+  - expected: エディター
+    patterns:
+      - エディタ
+
+  - expected: プロパティー
+    patterns:
+      - プロパティ
+
+  - expected: クエリー
+    patterns:
+      - クエリ
+
+  - expected: レジストリー
+    patterns:
+      - レジストリ
+
+  - expected: リポジトリー
+    patterns:
+      - リポジトリ
+
+  - expected: ライブラリー
+    patterns:
+      - ライブラリ
+
+  - expected: バイナリー
+    patterns:
+      - バイナリ
+
+  - expected: メモリー
+    patterns:
+      - メモリ
+
+  - expected: ファクトリー
+    patterns:
+      - ファクトリ
+
+  - expected: アクセサリー
+    patterns:
+      - アクセサリ
+
+  # 日本語表現の統一
+  - expected: できる
+    patterns:
+      - 出来る
+
+  - expected: すでに
+    patterns:
+      - 既に
+
+  - expected: すべて
+    patterns:
+      - 全て
+
+  - expected: たとえば
+    patterns:
+      - 例えば
+
+  - expected: あるいは
+    patterns:
+      - 或いは
+
+  - expected: あらかじめ
+    patterns:
+      - 予め
+
+  - expected: いずれ
+    patterns:
+      - 何れ
+
+  - expected: いったん
+    patterns:
+      - 一旦
+
+  - expected: かつ
+    patterns:
+      - 且つ
+
+  - expected: および
+    patterns:
+      - 及び
+
+  - expected: ただし
+    patterns:
+      - 但し
+
+  - expected: または
+    patterns:
+      - 又は
+
+  - expected: ほかの
+    patterns:
+      - 他の
+
+  - expected: なぜ
+    patterns:
+      - 何故
+
+  - expected: ように
+    patterns:
+      - 様に
+
+  - expected: 次のとおり
+    patterns:
+      - 次の通り
+
+  - expected: とおり
+    patterns:
+      - 通り
+
+  - expected: ひとつ
+    patterns:
+      - 一つ
+
+  - expected: ふたつ
+    patterns:
+      - 二つ
+
+  - expected: みっつ
+    patterns:
+      - 三つ
+
+  # ビジネス用語
+  - expected: お客様
+    patterns:
+      - お客さま
+      - 御客様
+      - 御客さま
+
+  - expected: 問い合わせ
+    patterns:
+      - 問合せ
+      - 問合わせ
+      - 問い合せ
+
+  - expected: 見積もり
+    patterns:
+      - 見積り
+      - 見積
+
+  - expected: 申し込み
+    patterns:
+      - 申込み
+      - 申込
+
+  - expected: 取り扱い
+    patterns:
+      - 取扱い
+      - 取扱
+
+  - expected: 受け付け
+    patterns:
+      - 受付け
+      - 受付
+
+  - expected: 組み合わせ
+    patterns:
+      - 組合せ
+      - 組合わせ
+      - 組み合せ
+
+  - expected: 打ち合わせ
+    patterns:
+      - 打合せ
+      - 打合わせ
+      - 打ち合せ
+
+  - expected: 割り当て
+    patterns:
+      - 割当て
+      - 割当
+
+  - expected: 受け取り
+    patterns:
+      - 受取り
+      - 受取
+
+  - expected: 引き渡し
+    patterns:
+      - 引渡し
+      - 引渡
+
+  - expected: 差し支え
+    patterns:
+      - 差支え
+
+  # その他の統一
+  - expected: Web
+    patterns:
+      - web
+      - WEB
+
+  - expected: Wi-Fi
+    patterns:
+      - wifi
+      - WiFi
+      - Wifi
+
+  - expected: macOS
+    patterns:
+      - MacOS
+      - Mac OS
+
+  - expected: iOS
+    patterns:
+      - IOS
+
+  - expected: Android
+    patterns:
+      - android
+
+  - expected: Windows
+    patterns:
+      - windows
+
+  - expected: Linux
+    patterns:
+      - linux
+
+  - expected: Unix
+    patterns:
+      - unix
+      - UNIX
