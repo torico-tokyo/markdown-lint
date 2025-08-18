@@ -1,0 +1,52 @@
+{
+  "name": "@torico-tokyo/markdown-lint",
+  "version": "1.0.0",
+  "description": "TORICO社内共通のMarkdown Lint設定パッケージ",
+  "main": "index.js",
+  "scripts": {
+    "lint": "pnpm run lint:md && pnpm run lint:txt",
+    "lint:txt": "textlint .",
+    "lint:md": "markdownlint-cli2 ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/torico-tokyo/markdown-lint.git"
+  },
+  "keywords": [
+    "markdown",
+    "lint",
+    "markdownlint",
+    "textlint"
+  ],
+  "author": "TORICO",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/torico-tokyo/markdown-lint/issues"
+  },
+  "homepage": "https://github.com/torico-tokyo/markdown-lint#readme",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "dependencies": {
+    "markdownlint": "^0.33.0",
+    "textlint": "^14.0.4",
+    "textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet": "^1.0.1",
+    "textlint-rule-preset-ja-spacing": "^2.4.3",
+    "textlint-rule-preset-ja-technical-writing": "12.0.2",
+    "textlint-rule-preset-japanese": "10.0.4",
+    "textlint-rule-prh": "^6.0.0",
+    "textlint-rule-spellcheck-tech-word": "5.0.0",
+    "textlint-rule-terminology": "^5.2.10"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "^0.12.1"
+  },
+  "files": [
+    ".markdownlint-cli2.yaml",
+    ".markdownlint.yaml",
+    ".textlintrc.json",
+    "prh.yml",
+    "index.js",
+    "README.md"
+  ]
+}

@@ -1,0 +1,6 @@
+config: .markdownlint.json
+
+ignores:
+  - ".git/**"
+  - "node_modules/**"
+  - "CLAUDE.md"
